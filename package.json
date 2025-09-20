@@ -1,0 +1,30 @@
+{
+	"name": "dining-predictor",
+	"module": "src/index.ts",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"start": "bun run .",
+		"pm2": "pm2 start ecosystem.yml"
+	},
+	"dependencies": {
+		"node-schedule": "^2.1.1"
+	},
+	"devDependencies": {
+		"@lioness100/configs": "^1.0.34",
+		"@types/bun": "latest",
+		"@types/node-schedule": "^2.1.8",
+		"eslint": "^8.57.0",
+		"pm2": "^6.0.11",
+		"prettier": "^3.6.2"
+	},
+	"peerDependencies": {
+		"typescript": "^5"
+	},
+	"prettier": "@lioness100/configs/prettier",
+	"eslintConfig": {
+		"extends": [
+			"./node_modules/@lioness100/configs/.eslintrc.json"
+		]
+	}
+}

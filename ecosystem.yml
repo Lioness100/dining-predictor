@@ -1,0 +1,5 @@
+apps:
+  - name: "dining-predictor"
+    script: "src/index.ts"
+    interpreter: "bun"
+    time: true
